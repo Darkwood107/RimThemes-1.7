@@ -26,7 +26,6 @@ Themes engine for RimWorld. Make RimWorld look as you are or as you want.
 
 This is a drop-in replacement: it uses the same package ID as the original.
 Unsubscribe from (or disable) the original RimThemes before using it.
-
 Source code (GPL-3.0): https://github.com/Darkwood107/RimThemes-1.7
 ]]></description>
 </ModMetaData>
