@@ -102,6 +102,12 @@ namespace aRandomKiwi.RimThemes
                                 projector = go.AddComponent<Camera>();
                                 projector.clearFlags = CameraClearFlags.SolidColor;
                                 projector.backgroundColor = Color.black;
+                                //1.7 fix: the VideoPlayer renders into a RenderTexture and does not need this camera.
+                                //Left enabled, it kept rendering the world layers (stars, labels) from a fixed
+                                //position under Waylith, freezing the world-map skybox on screen.
+                                projector.cullingMask = 0;
+                                projector.depth = -100;
+                                projector.enabled = false;
                                 CurrentMainAnimatedBg = projector.gameObject.AddComponent<VideoPlayer>();
                             }
                             CurrentMainAnimatedBg.skipOnDrop = true;
